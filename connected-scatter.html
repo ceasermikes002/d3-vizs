@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Connected Scatter Plot - D3.js Visualization</title>
+  <link rel="stylesheet" href="styles/main.css">
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@observablehq/plot@latest/dist/plot.umd.min.js"></script>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="nav-brand">D3.js Visualizations</div>
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="streamgraph.html" class="nav-link">Streamgraph</a></li>
+        <li><a href="connected-scatter.html" class="nav-link active">Connected Scatter</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="viz-content">
+    <div class="viz-header">
+      <h1>Connected Scatter Plot</h1>
+      <p>Miles driven per person vs. gasoline price, animated over years</p>
+    </div>
+
+    <section class="viz-container" id="connected-scatter-d3"></section>
+    <section class="viz-container" id="connected-scatter-plot" style="background:#fff"></section>
+
+    <section class="about-section" style="margin-top:2rem">
+      <h2>Explanation</h2>
+      <p>
+        A connected scatter plot shows how two variables change together over time by plotting points
+        for each time period and connecting them in chronological order. Here, the x-axis encodes miles
+        driven per person per year and the y-axis encodes the average gasoline price per gallon. The line
+        animates to reveal the trajectory across years, circle markers highlight annual observations, and labels
+        indicate the year near each point.
+      </p>
+      <p>
+        The first chart uses D3: scales come from data extents, axes include gridlines, the path uses a smooth
+        Catmull–Rom curve, and stroke-dasharray animation progressively draws the line. The second chart renders the
+        same data declaratively with markers and a grid.
+      </p>
+    </section>
+  </main>
+
+  <script src="scripts/connected-scatter.js"></script>
+</body>
+</html>

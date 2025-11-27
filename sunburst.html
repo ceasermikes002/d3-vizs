@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zoomable Sunburst - D3.js Visualization</title>
+  <link rel="stylesheet" href="styles/main.css">
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="nav-brand">D3.js Visualizations</div>
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="streamgraph.html" class="nav-link">Streamgraph</a></li>
+        <li><a href="connected-scatter.html" class="nav-link">Connected Scatter</a></li>
+        <li><a href="force-directed.html" class="nav-link">Force-Directed</a></li>
+        <li><a href="chord.html" class="nav-link">Chord</a></li>
+        <li><a href="sunburst.html" class="nav-link active">Sunburst</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="viz-content">
+    <div class="viz-header">
+      <h1>Zoomable Sunburst</h1>
+      <p>Radial partition with click-to-zoom on hierarchical data</p>
+    </div>
+    <section class="viz-container" id="sunburst-container"></section>
+    <section class="about-section" style="margin-top:2rem">
+      <h2>Explanation</h2>
+      <p>
+        A sunburst visualizes hierarchical data as concentric rings. Each arc represents a node,
+        sized by its value; clicking zooms into a branch to reveal deeper levels. This pattern makes it
+        easy to explore nested categories such as product taxonomies or file systems.
+      </p>
+    </section>
+  </main>
+
+  <script src="scripts/sunburst.js"></script>
+</body>
+</html>
