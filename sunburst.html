@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Zoomable Sunburst - D3.js Visualization</title>
+  <title>Treemap - D3.js Visualization</title>
   <link rel="stylesheet" href="styles/main.css">
   <script src="https://d3js.org/d3.v7.min.js"></script>
 </head>
@@ -17,23 +17,23 @@
         <li><a href="connected-scatter.html" class="nav-link">Connected Scatter</a></li>
         <li><a href="force-directed.html" class="nav-link">Force-Directed</a></li>
         <li><a href="chord.html" class="nav-link">Chord</a></li>
-        <li><a href="sunburst.html" class="nav-link active">Sunburst</a></li>
+        <li><a href="sunburst.html" class="nav-link active">Treemap</a></li>
       </ul>
     </div>
   </nav>
 
   <main class="viz-content">
     <div class="viz-header">
-      <h1>Zoomable Sunburst</h1>
-      <p>Radial partition with click-to-zoom on hierarchical data</p>
+      <h1>Treemap</h1>
+      <p>Hierarchical categories sized by value</p>
     </div>
-    <section class="viz-container" id="sunburst-container"></section>
+    <section class="viz-container" id="treemap-container"></section>
     <section class="about-section" style="margin-top:2rem">
       <h2>Explanation</h2>
       <p>
-        A sunburst visualizes hierarchical data as concentric rings. Each arc represents a node,
-        sized by its value; clicking zooms into a branch to reveal deeper levels. This pattern makes it
-        easy to explore nested categories such as product taxonomies or file systems.
+        A treemap displays hierarchical data using nested rectangles. The area of each rectangle is
+        proportional to its value, and colors indicate the top-level category. This layout makes efficient
+        use of space and reveals the relative weight of items and groups at a glance.
       </p>
     </section>
   </main>
